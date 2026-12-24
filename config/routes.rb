@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  get "scores/index"
+  get "characters/index"
+  post "scores/create"
   root "homepage#index"
   get "homepage/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
