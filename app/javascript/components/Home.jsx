@@ -126,11 +126,11 @@ if(scoreSubmitted) {
 
 if(gameFinished) {
   return (
-  <div>
+  <div id="end-game-container">
     <h1>Amazing! You found all the characters!</h1>
     <div>It took you {seconds} seconds to find them!</div>
- {(highscores.some((score) => score.time < seconds) || highscores.length < 5) && <div id="name-input">
-        You reached a top 5 score! Enter your name for recognition!
+ {(highscores.some((score) => score.time > seconds) || highscores.length < 5) && <div id="name-input">
+        <h2>You reached a top 5 score! Enter your name for recognition!</h2>
         <input type="text" value={ name } onChange={ onChange } />
         <button onClick={ onSubmit }>Submit</button>
     </div> }
@@ -139,13 +139,13 @@ if(gameFinished) {
 
   return ( 
     <div id="highscore-game-container">
-      <div id="highscores">Highscores: { highscores.map((score) => {
-          return <div>Name: {score.name}, <br/> Time: {score.time}s</div>
+      <div id="highscores"><highscores className="underline">Highscores:</highscores> { highscores.map((score) => {
+          return <div><column>Name:</column> {score.name} <br/> <column>Time:</column> {score.time}s</div>
         })}</div>
       <div id="game-container">
         <div id="head-bar">
           <h1>Where's Waldo?!</h1>
-          <div>Timer: {seconds}s </div>
+          <div id="timer">Timer: {seconds}s </div>
         </div>
          { foundMessage && <h2 className="text-4xl text-center text-amber-700 underline" >{foundMessage}</h2> }
         <div id="image-container">

@@ -32,7 +32,7 @@ img {
 }
 
 h1 {
-    font-size: 30px;
+    font-size: 50px;
     font-weight: 900;
     text-align: center;
 }
@@ -48,6 +48,9 @@ h1 {
 #name-input {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
 
 #head-bar {
@@ -71,9 +74,37 @@ h1 {
     color: crimson;
 }
 input {
-    border: solid 3px black;
+    border: solid 2px black;
+    width: 150px;
 }
 
 button {
-    border: solid 3px black;
+    border: solid 2px black;
+    width: 100px;
+    border-radius: 20px;
+}
+
+column {
+    color: black;
+}
+
+highscores {
+    color: brown;
+    font-size: 25px;
+}
+
+#timer {
+    font-size: 20px;
+}
+
+#end-game-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 25px;
+    font-weight: 700;
 }
